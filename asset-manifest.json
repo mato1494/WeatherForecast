@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.js": "/WeatherForecast/static/js/main.77cef53c.js",
+    "static/js/318.9248c789.chunk.js": "/WeatherForecast/static/js/318.9248c789.chunk.js",
+    "static/js/151.c9f3ec13.chunk.js": "/WeatherForecast/static/js/151.c9f3ec13.chunk.js",
+    "static/js/616.aa0d8859.chunk.js": "/WeatherForecast/static/js/616.aa0d8859.chunk.js",
+    "static/js/763.3c3aea88.chunk.js": "/WeatherForecast/static/js/763.3c3aea88.chunk.js",
+    "static/js/89.45314dc8.chunk.js": "/WeatherForecast/static/js/89.45314dc8.chunk.js",
+    "index.html": "/WeatherForecast/index.html",
+    "main.77cef53c.js.map": "/WeatherForecast/static/js/main.77cef53c.js.map",
+    "318.9248c789.chunk.js.map": "/WeatherForecast/static/js/318.9248c789.chunk.js.map",
+    "151.c9f3ec13.chunk.js.map": "/WeatherForecast/static/js/151.c9f3ec13.chunk.js.map",
+    "616.aa0d8859.chunk.js.map": "/WeatherForecast/static/js/616.aa0d8859.chunk.js.map",
+    "763.3c3aea88.chunk.js.map": "/WeatherForecast/static/js/763.3c3aea88.chunk.js.map",
+    "89.45314dc8.chunk.js.map": "/WeatherForecast/static/js/89.45314dc8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.77cef53c.js"
+  ]
+}
